@@ -7,7 +7,10 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "serve:ssr:cypress-shell-windows": "node dist/cypress-shell-windows/server/server.mjs"
+    "serve:ssr:cypress-shell-windows": "node dist/cypress-shell-windows/server/server.mjs",
+    "e2e": "ng e2e",
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run"
   },
   "private": true,
   "packageManager": "npm@11.17.0",
@@ -28,6 +31,7 @@
     "@angular/build": "^22.1.3",
     "@angular/cli": "^22.1.3",
     "@angular/compiler-cli": "^22.1.0",
+    "@cypress/schematic": "^5.0.0",
     "@types/express": "^5.0.1",
     "@types/node": "^20.17.19",
     "cypress": "^15.20.1",
